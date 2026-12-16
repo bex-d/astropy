@@ -164,7 +164,7 @@ def_unit(
 # TIME
 
 def_unit(
-    ["s", "second"],
+    ["s", "second", "seconds"],
     namespace=_ns,
     prefixes=True,
     doc="second: base unit of time in SI.",
