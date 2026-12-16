@@ -34,7 +34,7 @@ def_unit(
 # We exclude c as a prefix so we can define cm as a derived unit,
 # not a PrefixUnit. That way it can be used in cgs as a base unit.
 def_unit(
-    ["m", "meter"],
+    ["m", "meter", "meters", "metre", "metres"],
     namespace=_ns,
     prefixes=True,
     exclude_prefixes=["c"],
