@@ -277,7 +277,7 @@ def_unit(
 # TEMPERATURE
 
 def_unit(
-    ["K", "Kelvin"],
+    ["K", "Kelvin", "kelvin],
     namespace=_ns,
     prefixes=True,
     doc="Kelvin: temperature with a null point at absolute zero.",
