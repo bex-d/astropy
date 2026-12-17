@@ -20,6 +20,16 @@ __all__: list[str] = []  #  Units are added at the end
 _ns = globals()
 
 ###########################################################################
+# VOLUMES
+
+def_unit(
+    ["Sv", "sv"],
+    1e6 * si.m**3 / si.s,
+    namespace=_ns,
+    prefixes=True,
+    doc="Sv: Sverdrup ",
+)
+###########################################################################
 # AREAS
 
 def_unit(
