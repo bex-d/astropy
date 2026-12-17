@@ -459,13 +459,13 @@ def_unit(
     prefixes=True,
     doc="gray: absorbed dose of ionizing radiation or kinetic energy released per unit mass (kerma)",
 )
-def_unit(
-    ["Sv", "sievert"],
-    J * kg**-1,
-    namespace=_ns,
-    prefixes=True,
-    doc="sievert: equivalent dose of ionizing radiation",
-)
+#def_unit(
+#    ["Sv", "sievert"],
+#    J * kg**-1,
+#    namespace=_ns,
+#    prefixes=True,
+#    doc="sievert: equivalent dose of ionizing radiation",
+#)
 
 
 ###########################################################################
